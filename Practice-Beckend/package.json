@@ -2,9 +2,10 @@
   "name": "git_full_node_express",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "module": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "repository": {
     "type": "git",
@@ -17,5 +18,9 @@
   "bugs": {
     "url": "https://github.com/faizurrehman39804/Node-Express-Complete/issues"
   },
-  "homepage": "https://github.com/faizurrehman39804/Node-Express-Complete#readme"
+  "homepage": "https://github.com/faizurrehman39804/Node-Express-Complete#readme",
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemon": "^3.1.14"
+  }
 }

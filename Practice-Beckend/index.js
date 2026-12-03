@@ -1,10 +1,10 @@
 // const express = require('express');
 // const server = express();
   
-// const server = http.createServer((req, res) => {
-//   res.end("Welcome to Express JS");
-// });
-///////////////
+// // const server = http.createServer((req, res) => {
+// //   res.end("Welcome to Express JS");
+// // });
+
 // server.get('/', (req, res) => {
 //   res.send("Geee Jinab.......");
 // });
